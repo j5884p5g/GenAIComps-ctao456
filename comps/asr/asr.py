@@ -52,3 +52,4 @@ if __name__ == "__main__":
     asr_endpoint = os.getenv("ASR_ENDPOINT", "http://localhost:7066")
     logger.info("[asr - router] ASR initialized.")
     opea_microservices["opea_service@asr"].start()
+# Trigger
